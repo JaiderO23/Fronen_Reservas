@@ -1,0 +1,61 @@
+.servicios-container {
+  margin-bottom: 30px;
+}
+
+.servicios-container h2 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.servicios-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.servicio-card {
+  background: white;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.servicio-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  border-color: #1976d2;
+}
+
+.servicio-card.selected {
+  border-color: #1976d2;
+  background-color: #e3f2fd;
+  box-shadow: 0 4px 12px rgba(25, 118, 210, 0.2);
+}
+
+.servicio-card h3 {
+  margin: 0 0 10px 0;
+  color: #1976d2;
+  font-size: 1.3rem;
+}
+
+.servicio-descripcion {
+  color: #666;
+  margin: 10px 0;
+  line-height: 1.5;
+}
+
+.servicio-info {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid #e0e0e0;
+}
+
+.servicio-duracion,
+.servicio-precio {
+  font-weight: 600;
+  color: #333;
+}

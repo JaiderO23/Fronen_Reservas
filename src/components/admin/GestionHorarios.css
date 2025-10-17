@@ -1,0 +1,52 @@
+.gestion-horarios-container {
+  padding: 20px;
+}
+
+.horarios-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+.horario-card {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-left: 4px solid #e0e0e0;
+}
+
+.horario-card.activo {
+  border-left-color: #4caf50;
+}
+
+.horario-card.inactivo {
+  border-left-color: #f44336;
+}
+
+.horario-card h3 {
+  margin: 0 0 15px 0;
+  color: #333;
+  font-size: 1.2rem;
+}
+
+.horario-info {
+  margin-bottom: 15px;
+}
+
+.horario-info p {
+  margin: 0 0 8px 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1976d2;
+}
+
+.horario-acciones {
+  display: flex;
+  gap: 10px;
+}
+
+.sin-horario {
+  color: #999;
+  font-style: italic;
+}

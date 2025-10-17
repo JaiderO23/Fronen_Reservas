@@ -1,0 +1,35 @@
+.gestion-dias-container {
+  padding: 20px;
+}
+
+.dias-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.dia-card {
+  background: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border-left: 4px solid #f44336;
+}
+
+.dia-fecha {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.dia-motivo {
+  color: #666;
+  margin-bottom: 15px;
+  font-style: italic;
+}
+
+.dia-acciones {
+  display: flex;
+  gap: 10px;
+}

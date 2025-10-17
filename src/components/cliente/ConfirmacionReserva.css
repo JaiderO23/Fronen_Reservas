@@ -1,0 +1,98 @@
+.confirmacion-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 70vh;
+  padding: 20px;
+}
+
+.confirmacion-card {
+  background: white;
+  border-radius: 12px;
+  padding: 40px;
+  max-width: 600px;
+  width: 100%;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.confirmacion-icono {
+  font-size: 80px;
+  margin-bottom: 20px;
+}
+
+.confirmacion-card h1 {
+  color: #4caf50;
+  margin-bottom: 15px;
+  font-size: 2rem;
+}
+
+.confirmacion-mensaje {
+  color: #666;
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+.confirmacion-detalles {
+  background-color: #f5f5f5;
+  padding: 25px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+  text-align: left;
+}
+
+.confirmacion-detalles h3 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #333;
+  text-align: center;
+}
+
+.detalle-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 12px 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.detalle-item:last-child {
+  border-bottom: none;
+}
+
+.detalle-label {
+  font-weight: 600;
+  color: #666;
+}
+
+.detalle-valor {
+  color: #333;
+}
+
+.detalle-valor.codigo {
+  font-weight: bold;
+  color: #1976d2;
+  font-size: 18px;
+}
+
+.confirmacion-info {
+  background-color: #e3f2fd;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+}
+
+.confirmacion-info p {
+  margin: 10px 0;
+  color: #1976d2;
+}
+
+.confirmacion-acciones {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.confirmacion-acciones .btn {
+  min-width: 180px;
+}
